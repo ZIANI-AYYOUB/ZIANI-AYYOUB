@@ -46,7 +46,7 @@ Coming soon! I'm working on practical projects to improve my development skills.
 
 🤝 Connect With Me
 
-- LinkedIn: www.linkedin.com/in/Ziani-Ayyoub
+- LinkedIn: www.linkedin.com/in/ZIANI-AYYOUB
 - GitHub: https://github.com/ZIANI-AYYOUB
 
 ---
